@@ -65,3 +65,4 @@ nucleus sampling
 context variable
 drop trait
 cqrs
+partition pruning
