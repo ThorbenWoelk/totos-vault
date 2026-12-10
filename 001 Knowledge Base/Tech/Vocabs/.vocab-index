@@ -66,3 +66,4 @@ context variable
 drop trait
 cqrs
 partition pruning
+template literal type
