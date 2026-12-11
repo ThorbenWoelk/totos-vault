@@ -67,3 +67,4 @@ drop trait
 cqrs
 partition pruning
 template literal type
+perplexity
