@@ -68,3 +68,4 @@ cqrs
 partition pruning
 template literal type
 perplexity
+partial application
