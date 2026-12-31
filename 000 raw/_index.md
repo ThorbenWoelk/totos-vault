@@ -7,7 +7,7 @@ tags:
   - automation
   - manifest
 connections:
-  - "[[000 raw/_inbox/0 - TIL/_index|0 - TIL Index]]"
+  - "[[000 raw/0 - TIL/_index|0 - TIL Index]]"
   - "[[001 Knowledge Base/AI/_index|AI Index]]"
   - "[[001 Knowledge Base/Concepts/_index|Concepts Index]]"
 ai_generated: true

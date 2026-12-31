@@ -306,3 +306,9 @@ The key to successful product development is maintaining focus on user value whi
 - **Documentation**: Writes clear documentation of learnings and future hurdles post-implementation.
 - **Scientific Approach**: Follows an agile, scientific method as advocated by [[Heiko Utter-Gonner]].
 
+## Related notes
+
+- [[001 Knowledge Base/Concepts/Building a Product Team|Building a Product Team]]
+- [[001 Knowledge Base/Concepts/Team OKRs and Impact|Team OKRs and Impact]]
+- [[001 Knowledge Base/Concepts/User Story Mapping by Use Case|User Story Mapping by Use Case]]
+

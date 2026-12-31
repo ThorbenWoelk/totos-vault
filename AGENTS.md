@@ -7,6 +7,7 @@ This is an Obsidian vault. It is a collection of .md files.
 - Rule 0: keep this vault fresh
 - Include standard properties in notes, except README and AGENTS files.
 - README and AGENTS files at any depth must not contain properties (YAML frontmatter), including `AGENTS.md.md`.
+- Folder structure: every folder contains either subfolders or only files—no mixing of subfolders and note files (except `README.md`, folder-level `AGENTS.md`/`AGENTS.md.md`, and `wiki-compiler`-generated `_index.md`).
 
 ### Git workflow
 

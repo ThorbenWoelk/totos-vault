@@ -6,7 +6,7 @@ tags:
   - index
   - knowledge-base
 connections:
-  - "[[000 raw/_inbox/0 - TIL/_index|0 - TIL Index]]"
+  - "[[000 raw/0 - TIL/_index|0 - TIL Index]]"
   - "[[001 Knowledge Base/AI/_index|AI Index]]"
   - "[[001 Knowledge Base/Concepts/_index|Concepts Index]]"
   - "[[001 Knowledge Base/Data/_index|Data Index]]"
@@ -27,7 +27,7 @@ tagging_last_processed: 2026-05-15
 
 | Section | Articles | Last Updated |
 |---------|----------|--------------|
-| [[000 raw/_inbox/0 - TIL/_index\|0 - TIL]] | 1 | 2026-04-15 |
+| [[000 raw/0 - TIL/_index\|0 - TIL]] | 1 | 2026-04-15 |
 | [[001 Knowledge Base/AI/_index\|AI]] | 46 | 2026-04-15 |
 | [[001 Knowledge Base/Concepts/_index\|Concepts]] | 8 | 2026-04-15 |
 | [[001 Knowledge Base/Data/_index\|Data]] | 14 | 2026-04-15 |

@@ -44,3 +44,7 @@ Even without architectural changes, a fine-tuned RoBERTa can generate coherent l
 
 - Nathan. (n.d.). [BERT is just a single text diffusion step](https://nathan.rs/posts/roberta-diffusion/). nathan.rs.
 
+## Related notes
+
+- [[001 Knowledge Base/AI/Models & Research/Reformer Language Models|Reformer Language Models]]
+

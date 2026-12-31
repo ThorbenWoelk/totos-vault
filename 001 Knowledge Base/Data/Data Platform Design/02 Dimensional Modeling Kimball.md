@@ -89,3 +89,8 @@ Every dimension should have a "row 0" or "Unknown" member.
 * **Purpose**: When a Fact record has a missing or null foreign key (e.g., a page view where the user is not logged in), it joins to this "Unknown" row rather than dropping out of the join result (inner join) or having NULL attributes (left join).
 * **Outcome**: Reports show "Unknown" instead of missing data, which is clearer for analysts.
 
+## Related notes
+
+- [[001 Knowledge Base/Data/Data Platform Design/Kimball Fact Tables and Dimensions|Kimball Fact Tables and Dimensions]]
+- [[001 Knowledge Base/Data/Data Platform Design/OLAP Cubes and Modern Analytics|OLAP Cubes and Modern Analytics]]
+

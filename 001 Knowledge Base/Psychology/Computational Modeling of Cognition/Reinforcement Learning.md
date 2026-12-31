@@ -35,3 +35,8 @@ Reinforcement learning models how agents take actions in an environment to maxim
 - **Addiction**: Drugs of abuse hijack the RL system by creating artificial RPEs (see **[[../Substance-Related and Addictive Disorders/Alcohol Use Disorder]]**).
 - **Habit Formation**: The transition from goal-directed to habitual control (see **[[Health Behavior Change]]**).
 
+## Related notes
+
+- [[001 Knowledge Base/AI/Models & Research/Mastering Go Without Human Knowledge|Mastering Go Without Human Knowledge]]
+- [[001 Knowledge Base/AI/Models & Research/TextWorld Reinforcement Learning|TextWorld Reinforcement Learning]]
+

@@ -74,3 +74,7 @@ Given the following situation/assumptions, the function should do the following.
 # Classes  
 ## Should be small and cohesive and inherit from another
 
+## Related notes
+
+- [[002 Notes/Books/Function Parameters and Output Arguments|Function Parameters and Output Arguments]]
+

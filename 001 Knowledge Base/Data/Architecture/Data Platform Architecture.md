@@ -40,3 +40,8 @@ Choose push/pull/real-time ingestion based on source and contractual agreements 
 
 Google Pub/Sub, Python (byo, dlt), AWS Glue, Dataflow (Apache Beam), Azure Data Factory, Databricks Lakeflow
 
+## Related notes
+
+- [[001 Knowledge Base/Data/Data Platform Design/Spotify Event Pipelines|Spotify Event Pipelines]]
+- [[001 Knowledge Base/Data/Data Platform Design/Data Platform Design Practices|Data Platform Design Practices]]
+
